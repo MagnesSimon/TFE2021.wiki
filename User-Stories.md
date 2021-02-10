@@ -51,6 +51,8 @@ Dans la liste des matériaux présents dans le stock, à l'extrémité droite du
 Lorsqu'une ligne est supprimée, les données de cette ligne sont aussi supprimé de la base de données.
 </details>
 
+***
+
 ### _**US04: Changer la quantité d'un matériau**_ <br>
 En tant qu'utilisateur du bureau, je souhaite pouvoir modifier la quantité d'un matériau affichée dans la liste afin de corriger les quantités dans mes stocks.
 
