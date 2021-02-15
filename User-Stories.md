@@ -2,6 +2,8 @@
 * "L'utilisateur bureau" désigne l'employé travaillant au bureau sur l'application PC.
 * "L'utilisateur atelier" désigne les ouvriers travaillant dans l'atelier ayant accès à l'application mobile.
 
+***
+
 ### _**US01: Liste des matériaux**_ <br>
 En tant qu'utilisateur bureau, je souhaite, à l'ouverture de l'application, avoir une liste des matériaux disponibles dans mon stock afin de savoir ce qu'il y a dans mon stock.
 
