@@ -38,7 +38,7 @@ Sur le haut de l'écran se trouvent différents boutons permettant d'accéder à
 
 ***
 
-### _**US03: Champ de recherche**_ <br>
+### _**US03: Champ de recherche (Bureau)**_ <br>
 En tant qu'utilisateur bureau, je souhaite avoir une barre de recherche afin de gagner du temps.
 
 <details>
@@ -172,3 +172,57 @@ La liste se présente sous forme de tableau avec les colonnes suivantes:
 </details>
 
 ***
+
+### _**US12: Liste des matériaux (Atelier)**_ <br>
+En tant qu'utilisateur atelier, je souhaite avoir une liste des matériaux dans le stock afin de manipuler cette liste.
+
+<details>
+<summary>Détails</summary>
+Après avoir choisi le type d'utilisateur "atelier", on arrive sur une page affichant une liste des matériaux du stock sous forme de tableau comprenant les colonnes suivantes:
+
+* Nom du matériau
+* Catégorie
+* Quantité disponible
+
+Lorsque l'on clique sur le titre des colonnes "Nom du matériaux" et "Catégorie" cela permet d'effectuer un tri par ordre alphabétique / alphabétique inverse sur la colonne sélectionnée.
+</details>
+
+***
+
+### _**US12: Barre de recherche (Atelier)**_ <br>
+En tant qu'utilisateur atelier, je souhaite avoir une barre de recherche pour les matériaux afin de gagner du temps.
+
+<details>
+<summary>Détails</summary>
+En haut du tableau listant les matériaux se trouve une barre de recherche. Dans ce champ de recherche, on encode le nom du matériaux et lorsque l'on clique sur le bouton "valider", cela adapte le tableau pour n'afficher que les matériaux correspondants à la recherche effectuée.<br>
+
+
+<br>_Critères d'acceptation:_ <br>
+Lorsque l'on commence à taper le nom d'un matériau, cela affiche une petite liste des possibilités en fonction de ce qui a été entré dans le champ.<br>
+Lorsque l'on clique sur une des possibilité proposée, cela effectue la recherche avec cette donnée encodée.<br>
+Si il n'y a pas de résultat avec les données encodée dans le champs de recherches, cela affiche un message indiquant qu'il n'y a aucun résultat.
+</details>
+
+***
+
+### _**US13: Consommer un matériau**_ <br>
+En tant qu'utilisateur atelier, je souhaite pouvoir encoder le nombre de matériaux que j'ai consommé afin d'adapter le stock.
+
+<details>
+<summary>Détails</summary>
+Sur la tableau listant les matériaux, la case "Nom du matériau" est cliquable. Lorsque l'on clique dessus, une fenêtre apparaît avec différents boutons.
+
+* Un bouton " -1 ". 
+* Un bouton " - ".
+* Un bouton " + ".
+
+Si on clique sur le bouton " -1 ": la quantité de ce matériau dans le stock est diminué de 1. <br>
+Si on clique sur le bouton " - ": un champ apparaît permettant d'encoder la quantité exacte que l'atelier consomme ainsi qu'un bouton valider.<br>
+Si on clique sur le bouton " + ": un champ apparaît permettant d'encoder la quantité exacte que l'atelier consomme ainsi qu'un bouton valider.(Ce bouton existe pour permettre à un utilisateur atelier de corriger une erreur dans le stock). 
+
+Lors de chaque changement dans le stock, un message est généré et il apparait dans l'onglet "historique" pour l'utilisateur bureau. Ce message indique le matériau consommé et en quelle quantité.
+
+_Critères d'acceptation:_ <br>
+Pour le bouton " - " et le bouton " + ", l'utilisateur ne peut encoder que des chiffres entier. <br>
+L'utilisateur peut encoder une quantité qui entraine une valeur négative dans le stock. Dans ce cas un message est envoyé dans l'onglet "Historique" pour l'utilisateur bureau. Ce message indique qu'un élément du stock est passé en négatif et que par conséquent il y a une erreur dans ce stock.<br>
+</details>
