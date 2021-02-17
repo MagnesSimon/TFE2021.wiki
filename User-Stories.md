@@ -5,7 +5,7 @@
 ***
 
 ### _**US01: Choix de l'utilisateur**_ <br>
-En tant qu'utilisateur, je souhaite pouvoir indiquer si je sui  un "utilisateur bureau" ou un "utilisateur atelier" afin d'avoir accès aux fonctionnalités que j'ai besoin.
+En tant qu'utilisateur, je souhaite pouvoir indiquer si je suis  un "utilisateur bureau" ou un "utilisateur atelier" afin d'avoir accès aux fonctionnalités que j'ai besoin.
 
 <details>
 <summary>Détails</summary>
