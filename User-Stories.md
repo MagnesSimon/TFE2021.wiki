@@ -163,6 +163,7 @@ En tant qu'utilisateur bureau, je souhaite avoir accès à la liste des matéria
 <summary>Détails</summary>
 Dans la page "Matériaux en pénurie" se trouve une liste de tout les éléments du stock dont la quantité actuelle est en dessous de la quantité minimale.
 La liste se présente sous forme de tableau avec les colonnes suivantes:
+
 * Nom du matériaux
 * Quantité actuelle
 * Quantité minimale
