@@ -12,6 +12,7 @@ En tant qu'utilisateur, je souhaite pouvoir indiquer si je sui  un "utilisateur 
 La première page du site comporte deux boutons( "Utilisateur bureau" et "Utilisateur atelier") permettant de choisir quel type d'utilisateur je suis.
 Lorsque je clique sur un des deux boutons, je suis redirigé vers la partie du site correspondante.<br>
 
+
 _Critères d'acceptation:_ <br>
 Après avoir sélectionner un type d'utilisateur, sur chaque page se trouvera un bouton permettant de revenir aux choix de l'utilisateur.
 </details>
@@ -43,6 +44,7 @@ En tant qu'utilisateur bureau, je souhaite avoir une barre de recherche afin de 
 <details>
 <summary>Détails</summary>
 En haut du tableau contenant tous les matériaux et du tableau contenant les matériaux en pénurie se trouve un champ de recherche. Dans ce champ de recherche, on encode le nom du matériaux et lorsque l'on clique sur le bouton "valider", cela adapte le tableau pour n'afficher que les matériaux correspondants à la recherche effectuée.<br>
+
 
 _Critères d'acceptation:_ <br>
 Lorsque l'on commence à taper le nom d'un matériau, cela affiche une petite liste des possibilités en fonction de ce qui a été entré dans le champ.<br>
@@ -84,6 +86,7 @@ En haut de l'écran d'accueil de l'application se trouvent un bouton permettant 
 
 Au bas du formulaire se trouve un bouton "Ajouter" qui permet de valider l'ajout de l'élément lors du clic. Lorsque l'ajout de l'élément est validé, les données du formulaire sont envoyées vers la base de données.<br>
 
+
 _Critères d'acceptation:_ <br>
 Chaque champs du formulaire doit être remplis avec des données valides. (chaîne de caractères pour le nom et la catégorie et nombre entier pour la quantité et quantité minimale. <br>
 Le nom du matériau ne doit pas être déjà existant dans la base de données.<br>
@@ -110,6 +113,7 @@ En tant qu'utilisateur du bureau, je souhaite pouvoir modifier la quantité d'un
 Sur le tableau de la liste des matériaux, lorsque l'on clic sur la case "quantité" d'une ligne, une fenêtre s'ouvre avec un champ contenant la quantité actuellement encodée dans le système. On peux alors encoder une nouvelle valeur et valider à l'aide d'un bouton.<br>
 Lorsque la nouvelle valeur est enregistrée un message récapitulatif du changement est généré et sera disponible dans l'onglet "Historique".<br>
 
+
 _Critère d'acceptation:_ <br>
 La données rentrée doit obligatoirement être une donnée valide (nombre entier supérieur ou égal à 0) sinon un message d'erreur apparaît indiquant que la donnée est invalide.
 </details>
@@ -123,6 +127,7 @@ En tant qu'utilisateur bureau, je souhaite pouvoir modifier la quantité minimal
 <summary>Détails</summary>
 Sur le tableau de la liste des matériaux, lorsque l'on clic sur la case "quantité minimale" d'une ligne, une fenêtre s'ouvre avec un champ contenant la quantité minimale actuellement encodée dans le système. On peux alors encoder une nouvelle valeur et valider à l'aide d'un bouton.<br>
 Lorsque la nouvelle valeur est enregistrée un message récapitulatif du changement est généré et sera disponible dans l'onglet "Historique".<br>
+
 
 _Critère d'acceptation_ <br>
 La données rentrée doit obligatoirement être une donnée valide (nombre entier supérieur ou égal à 0) sinon un message d'erreur apparaît indiquant que la donnée est invalide.
