@@ -12,8 +12,6 @@ En tant qu'utilisateur, je souhaite pouvoir indiquer si je sui  un "utilisateur 
 La première page du site comporte deux boutons( "Utilisateur bureau" et "Utilisateur atelier") permettant de choisir quel type d'utilisateur je suis.
 Lorsque je clique sur un des deux boutons, je suis redirigé vers la partie du site correspondante.
 
-
-
 _Critères d'acceptation:_ <br>
 Après avoir sélectionner un type d'utilisateur, sur chaque page se trouvera un bouton permettant de revenir aux choix de l'utilisateur.
 </details>
