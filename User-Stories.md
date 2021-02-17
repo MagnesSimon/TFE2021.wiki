@@ -4,7 +4,21 @@
 
 ***
 
-### _**US01: Liste des matériaux**_ <br>
+### _**US01: Choix de l'utilisateur**_ <br>
+En tant qu'utilisateur, je souhaite pouvoir indiquer si je sui  un "utilisateur bureau" ou un "utilisateur atelier" afin d'avoir accès aux fonctionnalités que j'ai besoin.
+
+<details>
+<summary>Détails</summary>
+La première page du site comporte deux boutons( "Utilisateur bureau" et "Utilisateur atelier") permettant de choisir quel type d'utilisateur je suis.
+Lorsque je clique sur un des deux boutons, je suis redirigé vers la partie du site correspondante.
+
+_Critères d'acceptation: _ <br>
+Après avoir sélectionner un type d'utilisateur, sur chaque page se trouvera un bouton permettant de revenir aux choix de l'utilisateur.
+</details>
+
+***
+
+### _**US02: Liste des matériaux**_ <br>
 En tant qu'utilisateur bureau, je souhaite, à l'ouverture de l'application, avoir une liste des matériaux disponibles dans mon stock afin de savoir ce qu'il y a dans mon stock.
 
 <details>
@@ -23,7 +37,7 @@ Sur le haut de l'écran se trouvent différents boutons permettant d'accéder à
 
 ***
 
-### _**US02: Ajout d'éléments à la liste**_ <br>
+### _**US03: Ajout d'éléments à la liste**_ <br>
 En tant qu'utilisateur bureau, je souhaite pouvoir ajouter un éléments à la liste des matériaux afin d'élargir mon catalogue.
 
 <details>
@@ -44,7 +58,7 @@ Le nom du matériau ne doit pas être déjà existant dans la base de données.<
 
 ***
 
-### _**US03: Suppression d'un matériau de la liste**_ <br>
+### _**US04: Suppression d'un matériau de la liste**_ <br>
 En tant qu'employé du bureau, je souhaite pouvoir supprimer un élément de la liste des matériaux  afin de le retirer de mon catalogue.
 <details>
 <summary>Détails</summary>
@@ -55,11 +69,98 @@ Lorsqu'une ligne est supprimée, les données de cette ligne sont aussi supprim�
 
 ***
 
-### _**US04: Changer la quantité d'un matériau**_ <br>
+### _**US05: Changer la quantité d'un matériau**_ <br>
 En tant qu'utilisateur du bureau, je souhaite pouvoir modifier la quantité d'un matériau affichée dans la liste afin de corriger les quantités dans mes stocks.
 
 <details>
 <summary>Détails</summary>
 Sur le tableau de la liste des matériaux, lorsque l'on clic sur la case "quantité" d'une ligne, une fenêtre s'ouvre avec un champ contenant la quantité actuellement encodée dans le système. On peux alors encoder une nouvelle valeur et valider à l'aide d'un bouton.<br>
 Lorsque la nouvelle valeur est enregistrée un message récapitulatif du changement est généré et sera disponible dans l'onglet "Historique".
+
+_Critère d'acceptation_ <br>
+La données rentrée doit obligatoirement être une donnée valide (nombre entier supérieur ou égal à 0) sinon un message d'erreur apparaît indiquant que la donnée est invalide.
 </details>
+
+***
+
+### _**US06: Changer la quantité minimale d'un matériau**_ <br>
+En tant qu'utilisateur bureau, je souhaite pouvoir modifier la quantité minimale d'un matériau de mon stock afin d'adapter ma gestion de stock.
+
+<details>
+<summary>Détails</summary>
+Sur le tableau de la liste des matériaux, lorsque l'on clic sur la case "quantité minimale" d'une ligne, une fenêtre s'ouvre avec un champ contenant la quantité minimale actuellement encodée dans le système. On peux alors encoder une nouvelle valeur et valider à l'aide d'un bouton.<br>
+Lorsque la nouvelle valeur est enregistrée un message récapitulatif du changement est généré et sera disponible dans l'onglet "Historique".
+
+_Critère d'acceptation_ <br>
+La données rentrée doit obligatoirement être une donnée valide (nombre entier supérieur ou égal à 0) sinon un message d'erreur apparaît indiquant que la donnée est invalide.
+</details>
+
+***
+
+### _**US07: Barre de navigation**_ <br>
+En tant qu'utilisateur bureau, je souhaite avoir une barre de navigation afin de naviguer entre les différents menu de l'application.
+
+<details>
+<summary>Détails</summary>
+Dans le haut de chaque page de l'application, une barre de navigation est présente. Dans cette barre de navigation se trouvent différents onglets permettant de naviguer vers chaque page du site. Lorsque l'on clique sur un onglet, l'utilisateur est redirigé vers la page correspondante. <br>
+Les onglets présent sur la barre de navigation sont les suivants:
+* Liste des matériaux
+* Historique
+* A recommander
+
+_Critères d'acceptation: _ <br>
+Lorsque l'on se trouve sur une page du site, l'onglet correspondant est grisé pour montrer qu'on est dans celui-ci.
+</details>
+
+***
+
+### _**US08: Historique**_ <br>
+En tant qu'utilisateur bureau, je souhaite avoir accès à un historique afin d'être informé de mes mouvements de stock.
+
+<details>
+<summary>Détails</summary>
+Dans la page "historique" se trouve une liste des matériaux qui ont subi une modification. La liste se présente sous forme de tableau avec les colonnes suivantes:
+* Date de modification
+* Heure de modification
+* Nom du matériau
+* Quantité ajustée (+2, -2, 0 dans le cas ou ce n'est pas la quantité qui a changé)
+* Quantité minimale ajustée (+2, -2, 0 dans le cas ou ce n'est pas la quantité qui a changé)
+
+_Critères d'acceptation: _ <br>
+La liste est triée de manière chronologique sur la date et l'heure (du plus récent au plus ancien)
+</details>
+
+***
+
+### _**US09: Matériaux en pénurie**_ <br>
+En tant qu'utilisateur bureau, je souhaite avoir accès à la liste des matériaux dont la quantité est inférieur au seuil minimal afin de préparer mes commande vers les fournisseur.
+
+<details>
+<summary>Détails</summary>
+Dans la page "Matériaux en pénurie" se trouve une liste de tout les éléments du stock dont la quantité actuelle est en dessous de la quantité minimale.
+La liste se présente sous forme de tableau avec les colonnes suivantes:
+* Nom du matériaux
+* Quantité actuelle
+* Quantité minimale
+* Déficit 
+* Commande en cours (Oui si la commande de ce matériau a déjà été passée, sinon non)
+
+</details>
+
+***
+
+### _**US10: Champ de recherche**_ <br>
+En tant qu'utilisateur bureau, je souhaite avoir une barre de recherche afin de gagner du temps.
+
+<details>
+<summary>Détails</summary>
+En haut du tableau contenant tous les matériaux et du tableau contenant les matériaux en pénurie se trouve un champ de recherche. Dans ce champ de recherche, on encode le nom du matériaux et lorsque l'on clique sur le bouton "valider", cela adapte le tableau pour n'afficher que les matériaux correspondants à la recherche effectuée.
+
+_Critères d'acceptation: _ <br>
+Lorsque l'on commence à taper le nom d'un matériau, cela affiche une petite liste des possibilités en fonction de ce qui a été entré dans le champ.<br>
+Lorsque l'on clique sur une des possibilité proposée, cela effectue la recherche avec cette donnée encodée.<br>
+Si il n'y a pas de résultat avec les données encodée dans le champs de recherches, cela affiche un message indiquant qu'il n'y a aucun résultat.
+
+</details>
+
+***
