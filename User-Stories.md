@@ -61,10 +61,10 @@ En tant qu'utilisateur bureau, je souhaite avoir une barre de navigation afin de
 <summary>Détails</summary>
 Dans le haut de chaque page de l'application, une barre de navigation est présente. Dans cette barre de navigation se trouvent différents onglets permettant de naviguer vers chaque page du site. Lorsque l'on clique sur un onglet, l'utilisateur est redirigé vers la page correspondante. <br>
 Les onglets présent sur la barre de navigation sont les suivants:
+
 * Liste des matériaux
 * Historique
 * A recommander
-
 
 <br>_Critères d'acceptation:_ <br>
 Lorsque l'on se trouve sur une page du site, l'onglet correspondant est grisé pour montrer qu'on est dans celui-ci.
@@ -79,6 +79,7 @@ En tant qu'utilisateur bureau, je souhaite pouvoir ajouter un éléments à la l
 <summary>Détails</summary>
 
 En haut de l'écran d'accueil de l'application se trouvent un bouton permettant d'accéder à un formulaire. Dans ce formulaire sont présents différents champs:
+
 * Nom
 * Quantité
 * Quantité minimale
@@ -141,6 +142,7 @@ En tant qu'utilisateur bureau, je souhaite avoir accès à un historique afin d'
 <details>
 <summary>Détails</summary>
 Dans la page "historique" se trouve une liste des matériaux qui ont subi une modification. La liste se présente sous forme de tableau avec les colonnes suivantes:
+
 * Date de modification
 * Heure de modification
 * Nom du matériau
@@ -148,7 +150,7 @@ Dans la page "historique" se trouve une liste des matériaux qui ont subi une mo
 * Quantité minimale ajustée (+2, -2, 0 dans le cas ou ce n'est pas la quantité qui a changé)
 
 
-<br>_Critères d'acceptation: _ <br>
+<br>_Critères d'acceptation:_ <br>
 La liste est triée de manière chronologique sur la date et l'heure (du plus récent au plus ancien)
 </details>
 
