@@ -10,7 +10,7 @@ En tant qu'utilisateur, je souhaite pouvoir indiquer si je sui  un "utilisateur 
 <details>
 <summary>Détails</summary>
 La première page du site comporte deux boutons( "Utilisateur bureau" et "Utilisateur atelier") permettant de choisir quel type d'utilisateur je suis.
-Lorsque je clique sur un des deux boutons, je suis redirigé vers la partie du site correspondante.<br>
+Lorsque je clique sur un des deux boutons, je suis redirigé vers la partie du site correspondante.
 
 
 _Critères d'acceptation:_ <br>
