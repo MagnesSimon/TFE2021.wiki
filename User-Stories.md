@@ -27,47 +27,67 @@ En tant qu'utilisateur bureau, je souhaite, à l'ouverture de l'application, avo
 
 Lorsque l'on ouvre l'application, on arrive sur un écran affichant la liste des matériaux dans le stock récupéré depuis la base de données.<br>
 La liste se présente sous la forme d'un tableau contenant les colonnes suivantes:
-* Nom
-* Quantité
-* Catégorie 
-* Valeur minimale 
+
+* Nom de l'élément
+* Catégorie
+* Référence
+* Finition
+* Quantité minimale
+* Quantité en stock
 
 Chaque titre de colonne est cliquable et permet d'effectuer u tri croissant/décroissant ou alphabétique/alphabétique inverse.<br>
 Sur le haut de l'écran se trouvent différents boutons permettant d'accéder à différentes fonctionnalités.
+
+En haut à gauche de la liste se trouve un menu déroulant permettant de sélectionner le pôle:
+
+* Tous
+* Petits accessoires
+* Profils
+* Silicone
+
+En haut à droite de la liste se trouve un champ de recherche. (Voir US: champ de recherche)
+
+A coté de la liste se trouve un bouton "Détails" lorsque l'on clique dessus, cala affiche plus de détails concernant l'élément. (voir US détails d'un élément)
+
 </details>
 
 ***
 
-### _**US03: Champ de recherche (Bureau)**_ <br>
+### _**US03: Barre de navigation**_ <br>
+En tant qu'utilisateur bureau, je souhaite avoir une barre de navigation afin de naviguer entre les différents menu de l'application.
+
+<details>
+<summary>Détails</summary>
+Dans le haut de chaque page de l'application coté "Bureau", une barre de navigation est présente. Dans cette barre de navigation se trouvent différents onglets permettant de naviguer vers chaque page du site. Lorsque l'on clique sur un onglet, l'utilisateur est redirigé vers la page correspondante. <br>
+Les onglets présent sur la barre de navigation sont les suivants:
+
+* Liste des matériaux
+* Matériaux à recommander
+* Historique
+* Ajouter un élément
+* Choix type d'utilisateur
+
+<br>_Critères d'acceptation:_ <br>
+Lorsque l'on se trouve sur une page du site, l'onglet correspondant est grisé pour montrer qu'on est dans celui-ci.
+</details>
+
+***
+
+### _**US04: Champ de recherche (Bureau)**_ <br>
 En tant qu'utilisateur bureau, je souhaite avoir une barre de recherche afin de gagner du temps.
 
 <details>
 <summary>Détails</summary>
-En haut du tableau contenant tous les matériaux et du tableau contenant les matériaux en pénurie se trouve un champ de recherche. Dans ce champ de recherche, on encode le nom du matériaux et lorsque l'on clique sur le bouton "valider", cela adapte le tableau pour n'afficher que les matériaux correspondants à la recherche effectuée.<br>
+En haut du tableau contenant tous les matériaux et du tableau contenant les matériaux en pénurie dans l'onglet "Matériaux en pénurie" et dans l'onglet "Historique" se trouve un champ de recherche.
+
+Dans ce champ de recherche, on encode le nom du matériaux et lorsque l'on clique sur le bouton "valider", cela adapte le tableau pour n'afficher que les matériaux correspondants à la recherche effectuée.<br>
 
 
 <br>_Critères d'acceptation:_ <br>
 Lorsque l'on commence à taper le nom d'un matériau, cela affiche une petite liste des possibilités en fonction de ce qui a été entré dans le champ.<br>
 Lorsque l'on clique sur une des possibilité proposée, cela effectue la recherche avec cette donnée encodée.<br>
 Si il n'y a pas de résultat avec les données encodée dans le champs de recherches, cela affiche un message indiquant qu'il n'y a aucun résultat.
-</details>
 
-***
-
-### _**US04: Barre de navigation**_ <br>
-En tant qu'utilisateur bureau, je souhaite avoir une barre de navigation afin de naviguer entre les différents menu de l'application.
-
-<details>
-<summary>Détails</summary>
-Dans le haut de chaque page de l'application, une barre de navigation est présente. Dans cette barre de navigation se trouvent différents onglets permettant de naviguer vers chaque page du site. Lorsque l'on clique sur un onglet, l'utilisateur est redirigé vers la page correspondante. <br>
-Les onglets présent sur la barre de navigation sont les suivants:
-
-* Liste des matériaux
-* Historique
-* A recommander
-
-<br>_Critères d'acceptation:_ <br>
-Lorsque l'on se trouve sur une page du site, l'onglet correspondant est grisé pour montrer qu'on est dans celui-ci.
 </details>
 
 ***
@@ -78,19 +98,41 @@ En tant qu'utilisateur bureau, je souhaite pouvoir ajouter un éléments à la l
 <details>
 <summary>Détails</summary>
 
-En haut de l'écran d'accueil de l'application se trouvent un bouton permettant d'accéder à un formulaire. Dans ce formulaire sont présents différents champs:
+Lorsque l'on accède à l'onglet "Ajouter un élément" depuis la barre de navigation, on arrive sur une nouvelle page. Sur cette page se trouve deux boutons: ajouter une catégorie (Voir US: ajout de catégorie) et ajouter un fournisseur (Voir US: Ajouter fournisseur).
 
-* Nom
-* Quantité
-* Quantité minimale
+En dessous de ces deux boutons, se trouve un formulaire permettant d'ajouter un élément. Le formulaire contient les champs suivants:
+
+* Nom élément
 * Catégorie
+* Matériau
+* Référence
+* Finition
+* Effet finition
+* Fournisseur
+* Quantité minimale
+* Quantité en stock
+* Dimensions avec les sous-champs suivants: Longueur, Largeur, Hauteur, Diamètre, entre-axe
+* Description
 
-Au bas du formulaire se trouve un bouton "Ajouter" qui permet de valider l'ajout de l'élément lors du clic. Lorsque l'ajout de l'élément est validé, les données du formulaire sont envoyées vers la base de données.<br>
+Au bas du formulaire se trouve un bouton "Valider" qui permet de valider l'ajout de l'élément lors du clic. Lorsque l'ajout de l'élément est validé, les données du formulaire sont envoyées vers la base de données.<br>
 
 
 <br>_Critères d'acceptation:_ <br>
-Chaque champs du formulaire doit être remplis avec des données valides. (chaîne de caractères pour le nom et la catégorie et nombre entier pour la quantité et quantité minimale. <br>
-Le nom du matériau ne doit pas être déjà existant dans la base de données.<br>
+Le champ "Nom élément" doit être non null.<br>
+La référence encodée ne peux pas être déjà existante dans la base de données. <br>
+Le champ catégorie est un menu déroulant contenant toutes les catégorie existante dans la base de données.<br>
+Le champ "Finition" doit être non null. Le champ "Effet Finition" peut être null<br>
+Le champ "Matériaux peut être null"
+Le champ "Fournisseur" est une liste déroulante contenant le nom de tous les fournisseur présent dans la base de données.<br>
+
+Le champ quantité minimale est un nombre entier positif. Si ce champ n'est pas rempli, il est marqué avec la valeur 0.<br>
+Le champ quantité en stock est un nombre entier positif. Si ce champ n'est pas rempli, il est marqué avec la valeur 0.<br>
+Pour les dimensions, les champs peuvent être null et peuvent être des chaîne de caractères.<br>
+Le champ "description" peut être null.<br>
+
+Chaque champ obligatoire est marqué avec un caractère étoile. <br>
+Si un ou plusieurs champs ne sont pas remplis correctement, lorsque l'on clique sur le boutons valider, un pop-up affiche un message indiquant que certaines données sont invalides. et en dessous de chaque champs contenant des données invalides, un message en rouge est affiché et indique la nature du problème. Exemple: "Veuillez saisir un nombre entier positif".
+
 </details>
 
 ***
@@ -101,7 +143,7 @@ En tant qu'employé du bureau, je souhaite pouvoir supprimer un élément de la 
 <summary>Détails</summary>
 
 Dans la liste des matériaux présents dans le stock, à l'extrémité droite du tableau, se trouve un petit bouton (croix rouge) qui permet lors du clic de supprimer la ligne. Un pop-up apparait avec un message d'avertissement et un bouton pour confirmer la suppression afin de ne pas faire de suppression par erreur. <br>
-Lorsqu'une ligne est supprimée, les données de cette ligne sont aussi supprimé de la base de données.
+Lorsqu'une ligne est supprimée, les données de cette ligne sont aussi supprimé de la base de données. Un message indiquant la suppression est envoyer vers l'historique.
 </details>
 
 ***
@@ -145,13 +187,21 @@ Dans la page "historique" se trouve une liste des matériaux qui ont subi une mo
 
 * Date de modification
 * Heure de modification
-* Nom du matériau
+* Nom de l'élément
+* Référence
+* Finition
+* Quantité minimale ajustée (+2, -2, 0 dans le cas ou ce n'est pas la quantité min qui a changé)
 * Quantité ajustée (+2, -2, 0 dans le cas ou ce n'est pas la quantité qui a changé)
-* Quantité minimale ajustée (+2, -2, 0 dans le cas ou ce n'est pas la quantité qui a changé)
 
 
 <br>_Critères d'acceptation:_ <br>
-La liste est triée de manière chronologique sur la date et l'heure (du plus récent au plus ancien)
+La barre de navigation est présente en haut de la page<br>
+En haut à gauchede la liste de l'historique se trouve un menu déroulant permettant de choisir un pôle: Tous, Petits accessoires, Profils, Silicone.<br>
+En haut à droite de la liste de l'historique se trouve un champ de recherche.<br>
+La liste est triée de manière chronologique sur la date et l'heure. (du plus récent au plus ancien)<br>
+Lorsque une quantité modifiée (en stock ou minimale) est négative, la case est dans une couleur rouge.<br>
+Lorsque une quantité modifiée (en stock ou minimale) est positive, la case est dans une couleur verte.
+
 </details>
 
 ***
@@ -165,27 +215,54 @@ Dans la page "Matériaux en pénurie" se trouve une liste de tout les éléments
 La liste se présente sous forme de tableau avec les colonnes suivantes:
 
 * Nom du matériaux
-* Quantité actuelle
+* Référence
 * Quantité minimale
+* Quantité actuelle
 * Déficit 
-* Commande en cours (Oui si la commande de ce matériau a déjà été passée, sinon non)
+* Fournisseur
+* Commande en cours 
 
+A droite du chaque ligne du tableau, se trouve un bouton permettant de marqué le matériau comme "Commander" et "Reçu".
+
+_Critères d'acceptation:_ <br>
+En haut de la page se trouve la barre de navigation.<br>
+En haut à gauche du tableau se trouve un menu déroulant permettant de sélectionner un pôle spécifique: Tous, Petits accessoires, Profils, Silicone.<br>
+En haut à droite se trouve un champ de recherche.<br>
+
+Le déficit est une valeur calculée: Quantité minimale - Quantité en stock. <br>
+La case commande en cours accepte deux valeur: "Oui" et "Non". Par défaut la valeur est "Non". Lorsque cette valeur est "Non" La case est de couleur rouge, si la valeur est "Oui" la case est de couleur verte.<br>
+Lorsque la valeur de la case "Commande en cours" est "Non", un bouton avec marqué "Commande lancée" est présent. Au clic de ce bouton, la valeur de "Commande en cours" passe à "Oui".<br>
+Lorsque la valeur de la case "Commande en cours" est "Oui", un bouton avec marqué "Commande reçue" est présent. Au clic de ce bouton, un champ apparait permettant d'encodé le nombre de pièce reçu. Cette valeur encodée doit être un entier positif et est additionné avec la valeur de quantité en stock. Si la valeur du stock repasse au dessus de la valeur minimale, la ligne est retirée du tableau. 
 </details>
 
 ***
 
-### _**US12: Liste des matériaux (Atelier)**_ <br>
+### _**US12: Acceuil (Atelier)**_ <br>
 En tant qu'utilisateur atelier, je souhaite avoir une liste des matériaux dans le stock afin de manipuler cette liste.
 
 <details>
 <summary>Détails</summary>
 Après avoir choisi le type d'utilisateur "atelier", on arrive sur une page affichant une liste des matériaux du stock sous forme de tableau comprenant les colonnes suivantes:
 
-* Nom du matériau
-* Catégorie
+* Nom élément
+* Référence
+* Finition
 * Quantité disponible
 
-Lorsque l'on clique sur le titre des colonnes "Nom du matériaux" et "Catégorie" cela permet d'effectuer un tri par ordre alphabétique / alphabétique inverse sur la colonne sélectionnée.
+En plus de ces champs, se trouvent les boutons suivants
+* Enlever 1. 
+* Enlever plusieurs. 
+* Ajouter
+
+Au clic sur le bouton "enlever 1": cela soustrait 1 à la quantité en stock et envoie la nouvelle donnée à la base de données.(Voir US 13)<br>
+Au clic sur le bouton "enlever plusieurs", cela ouvre un champs dans lequel on encode un nombre entier positif non nul. Cette données est soustraite à la valeur du stock et la nouvelle valeur du stock est envoyer ers la DB.(Voir US 13) <br>
+Au clic sur le bouton "Ajouter", cela ouvre un champs dans lequel on encode un nombre entier positif non nul. Cette données est additionnéeà la valeur du stock et la nouvelle valeur du stock est envoyer ers la DB.(Voir US 13) <br>
+
+Lorsque l'on clique sur le titre des colonnes "Nom du matériaux" et "Référence" cela permet d'effectuer un tri par ordre alphabétique / alphabétique inverse sur la colonne sélectionnée.
+
+_Critères d'acceptation:_ <br>
+Dans les champs ouvert suite au clic avec les boutons "enlever plusieurs" et "ajouter", un bouton pour fermer cet onglet est présent. Et un bouton valider est présent.
+Dans les champs ouvert suite au clic avec les boutons "enlever plusieurs" et "ajouter", la valeur encodée doit être de type Integer non nulle et de valeur positive. Si ce n'est pas respecter, le bouton validé affiche un pop up indiquant que la valeur encodée est incorrect. <br>
 </details>
 
 ***
@@ -195,8 +272,8 @@ En tant qu'utilisateur atelier, je souhaite avoir une barre de recherche pour le
 
 <details>
 <summary>Détails</summary>
-En haut du tableau listant les matériaux se trouve une barre de recherche. Dans ce champ de recherche, on encode le nom du matériaux et lorsque l'on clique sur le bouton "valider", cela adapte le tableau pour n'afficher que les matériaux correspondants à la recherche effectuée.<br>
-
+En haut du tableau listant les matériaux se trouve une barre de recherche. Dans ce champ de recherche, on encode le nom du matériaux et lorsque l'on clique sur le bouton "valider", cela adapte le tableau pour n'afficher que les matériaux correspondants à la recherche effectuée.<br> 
+A droite du champ de recherche se trouve un bouton croix permettant de revenir à la liste complète.<br>
 
 <br>_Critères d'acceptation:_ <br>
 Lorsque l'on commence à taper le nom d'un matériau, cela affiche une petite liste des possibilités en fonction de ce qui a été entré dans le champ.<br>
@@ -224,6 +301,6 @@ Si on clique sur le bouton " + ": un champ apparaît permettant d'encoder la qua
 Lors de chaque changement dans le stock, un message est généré et il apparait dans l'onglet "historique" pour l'utilisateur bureau. Ce message indique le matériau consommé et en quelle quantité.
 
 _Critères d'acceptation:_ <br>
-Pour le bouton " - " et le bouton " + ", l'utilisateur ne peut encoder que des chiffres entier. <br>
+Pour le bouton " - " et le bouton " + ", l'utilisateur ne peut encoder que des chiffres entier positifs. <br>
 L'utilisateur peut encoder une quantité qui entraine une valeur négative dans le stock. Dans ce cas un message est envoyé dans l'onglet "Historique" pour l'utilisateur bureau. Ce message indique qu'un élément du stock est passé en négatif et que par conséquent il y a une erreur dans ce stock.<br>
 </details>
