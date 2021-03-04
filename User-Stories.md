@@ -283,7 +283,7 @@ Si il n'y a pas de résultat avec les données encodée dans le champs de recher
 
 ***
 
-### _**US13: Consommer un matériau**_ <br>
+### _**US13: Consommer un matériau (Atelier)**_ <br>
 En tant qu'utilisateur atelier, je souhaite pouvoir encoder le nombre de matériaux que j'ai consommé afin d'adapter le stock.
 
 <details>
@@ -303,4 +303,52 @@ Lors de chaque changement dans le stock, un message est généré et il apparait
 _Critères d'acceptation:_ <br>
 Pour le bouton " - " et le bouton " + ", l'utilisateur ne peut encoder que des chiffres entier positifs. <br>
 L'utilisateur peut encoder une quantité qui entraine une valeur négative dans le stock. Dans ce cas un message est envoyé dans l'onglet "Historique" pour l'utilisateur bureau. Ce message indique qu'un élément du stock est passé en négatif et que par conséquent il y a une erreur dans ce stock.<br>
+</details>
+
+***
+
+### _**US14: Nouvelle catégorie**_ <br>
+En tant qu'utilisateur, je souhaite pouvoir ajouter une catégorie afin d'adapter mes stocks.
+
+<details>
+<summary>Détails</summary>
+
+Dans l'onglet "Ajouter un élément" se trouve un bouton "Ajouter catégorie/fournisseur", lorsque l'on clique sur celui-ci, on est redirigé vers une nouvelle fenêtre. <br>
+Cette fenêtre contient la barre de navigation, un message indiquant que les champs en dessous permettent d'ajouter une catégorie. Les champs sont les suivants:
+
+* Nom élément (champ texte éditable)
+* Pôle (Menu déroulant avec les choix suivants: Petits accessoires, Profils, Silicone)
+
+en bas de ces champs se trouve un bouton valider qui permet d'envoyer cette nouvelle catégorie dans la base de données.
+
+_Critères d'acceptation:_ <br>
+Les deux champs doivent être non null.<br>
+Si les données sont invalides, lorsque l'on clique sur le bouton "valider", un message s'affiche indiquant que les données sont invalides. <br>
+Si les données sont valides, au clic sur le bouton "valider", un message s'affiche indiquant le bon ajout de la nouvelle catégorie et un récapitulatif est envoyé vers l'historique.<br>
+</details>
+
+***
+
+### _**US14: Nouveau fournisseur**_ <br>
+En tant qu'utilisateur, je souhaite pouvoir ajouter un fournisseur afin d'adapter mes stocks.
+
+<details>
+<summary>Détails</summary>
+
+Dans l'onglet "Ajouter un élément" se trouve un bouton "Ajouter catégorie/fournisseur", lorsque l'on clique sur celui-ci, on est redirigé vers une nouvelle fenêtre. <br>
+En plus de la partie ajout de catégorie, cette fenêtre contient la barre de navigation, un message indiquant que les champs en dessous permettent d'ajouter un fournisseur. Les champs sont les suivants:
+
+* Nom fournisseur (champ texte éditable)
+* Mail fournisseur (champ texte éditable)
+* Téléphone fournisseur (champ texte éditable)
+* Adresse fournisseur (champ texte éditable)
+* Localité (champ texte éditable)
+
+en bas de ces champs se trouve un bouton valider qui permet d'envoyer cette nouvelle catégorie dans la base de données.
+
+_Critères d'acceptation:_ <br>
+Les champs "nom fournisseur" et "mail fournisseur" doivent être non null.<br>
+Le champs "Localité doit être encodé avec une valeur existante dans la base de données. <br>
+Si les données sont invalides, lorsque l'on clique sur le bouton "valider", un message s'affiche indiquant que les données sont invalides. <br>
+Si les données sont valides, au clic sur le bouton "valider", un message s'affiche indiquant le bon ajout de la nouvelle catégorie et un récapitulatif est envoyé vers l'historique.<br>
 </details>
