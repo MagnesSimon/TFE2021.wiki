@@ -17,6 +17,8 @@ Lorsque je clique sur un des deux boutons, je suis redirigé vers la partie du s
 Après avoir sélectionner un type d'utilisateur, sur chaque page se trouvera un bouton permettant de revenir aux choix de l'utilisateur.
 </details>
 
+[Maquette choix utilisateur](https://github.com/MagnesSimon/TFE2021/blob/main/Maquettes/Choix%20utilisateur.PNG)
+
 ***
 
 ### _**US02: Liste des matériaux**_ <br>
@@ -51,6 +53,8 @@ A coté de la liste se trouve un bouton "Détails" lorsque l'on clique dessus, c
 
 </details>
 
+[Maquette Liste éléments](https://github.com/MagnesSimon/TFE2021/blob/main/Maquettes/Liste%20%C3%A9l%C3%A9ments.PNG)
+
 ***
 
 ### _**US03: Barre de navigation**_ <br>
@@ -70,6 +74,8 @@ Les onglets présent sur la barre de navigation sont les suivants:
 <br>_Critères d'acceptation:_ <br>
 Lorsque l'on se trouve sur une page du site, l'onglet correspondant est grisé pour montrer qu'on est dans celui-ci.
 </details>
+
+[Maquette barre de navigation](https://github.com/MagnesSimon/TFE2021/blob/main/Maquettes/barre%20de%20navigation.PNG)
 
 ***
 
@@ -134,6 +140,8 @@ Chaque champ obligatoire est marqué avec un caractère étoile. <br>
 Si un ou plusieurs champs ne sont pas remplis correctement, lorsque l'on clique sur le boutons valider, un pop-up affiche un message indiquant que certaines données sont invalides. et en dessous de chaque champs contenant des données invalides, un message en rouge est affiché et indique la nature du problème. Exemple: "Veuillez saisir un nombre entier positif".
 
 </details>
+
+[Maquette ajout d'élément](https://github.com/MagnesSimon/TFE2021/blob/main/Maquettes/Ajouter%20%C3%A9l%C3%A9ment.PNG)
 
 ***
 
@@ -204,6 +212,8 @@ Lorsque une quantité modifiée (en stock ou minimale) est positive, la case est
 
 </details>
 
+[Maquette Historique](https://github.com/MagnesSimon/TFE2021/blob/main/Maquettes/Historique.PNG)
+
 ***
 
 ### _**US10: Matériaux en pénurie**_ <br>
@@ -235,9 +245,11 @@ Lorsque la valeur de la case "Commande en cours" est "Non", un bouton avec marqu
 Lorsque la valeur de la case "Commande en cours" est "Oui", un bouton avec marqué "Commande reçue" est présent. Au clic de ce bouton, un champ apparait permettant d'encodé le nombre de pièce reçu. Cette valeur encodée doit être un entier positif et est additionné avec la valeur de quantité en stock. Si la valeur du stock repasse au dessus de la valeur minimale, la ligne est retirée du tableau. 
 </details>
 
+[Maquette Pénurie](https://github.com/MagnesSimon/TFE2021/blob/main/Maquettes/En%20p%C3%A9nurie.PNG)
+
 ***
 
-### _**US12: Acceuil (Atelier)**_ <br>
+### _**US12: Liste éléments (Atelier)**_ <br>
 En tant qu'utilisateur atelier, je souhaite avoir une liste des matériaux dans le stock afin de manipuler cette liste.
 
 <details>
@@ -264,6 +276,8 @@ _Critères d'acceptation:_ <br>
 Dans les champs ouvert suite au clic avec les boutons "enlever plusieurs" et "ajouter", un bouton pour fermer cet onglet est présent. Et un bouton valider est présent.
 Dans les champs ouvert suite au clic avec les boutons "enlever plusieurs" et "ajouter", la valeur encodée doit être de type Integer non nulle et de valeur positive. Si ce n'est pas respecter, le bouton validé affiche un pop up indiquant que la valeur encodée est incorrect. <br>
 </details>
+
+[Maquette liste élément atelier](https://github.com/MagnesSimon/TFE2021/blob/main/Maquettes/liste%20atelier.PNG)
 
 ***
 
@@ -307,7 +321,7 @@ L'utilisateur peut encoder une quantité qui entraine une valeur négative dans 
 
 ***
 
-### _**US15: Détails d'un élément**_ <br>
+### _**US14: Détails d'un élément**_ <br>
 En tant qu'utilisateur "bureau", je souhaite pouvoir voir les détails d'un élément afin de mieux me renseigner sur ceux-ci.
 
 <details>
@@ -327,6 +341,8 @@ Si un champ ne contient pas de données correspondante en base de données, il s
 Un bouton croix est présent pour fermer cette fenêtre.
 
 </details>
+
+[Maquette  Détails éléments](https://github.com/MagnesSimon/TFE2021/blob/main/Maquettes/d%C3%A9tails%20%C3%A9l%C3%A9ment.PNG)
 
 ***
 
@@ -349,6 +365,8 @@ Les deux champs doivent être non null.<br>
 Si les données sont invalides, lorsque l'on clique sur le bouton "valider", un message s'affiche indiquant que les données sont invalides. <br>
 Si les données sont valides, au clic sur le bouton "valider", un message s'affiche indiquant le bon ajout de la nouvelle catégorie et un récapitulatif est envoyé vers l'historique.<br>
 </details>
+
+[Maquette ajout catégorie (et fournisseur)](https://github.com/MagnesSimon/TFE2021/blob/main/Maquettes/Ajout%20cat%C3%A9gorie%20ou%20fournisseur.PNG)
 
 ***
 
@@ -375,3 +393,5 @@ Le champs "Localité doit être encodé avec une valeur existante dans la base d
 Si les données sont invalides, lorsque l'on clique sur le bouton "valider", un message s'affiche indiquant que les données sont invalides. <br>
 Si les données sont valides, au clic sur le bouton "valider", un message s'affiche indiquant le bon ajout de la nouvelle catégorie et un récapitulatif est envoyé vers l'historique.<br>
 </details>
+
+[Maquette ajout fournisseur (et catégorie)](https://github.com/MagnesSimon/TFE2021/blob/main/Maquettes/Ajout%20cat%C3%A9gorie%20ou%20fournisseur.PNG)
