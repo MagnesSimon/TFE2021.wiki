@@ -307,8 +307,31 @@ L'utilisateur peut encoder une quantité qui entraine une valeur négative dans 
 
 ***
 
-### _**US14: Nouvelle catégorie**_ <br>
-En tant qu'utilisateur, je souhaite pouvoir ajouter une catégorie afin d'adapter mes stocks.
+### _**US15: Détails d'un élément**_ <br>
+En tant qu'utilisateur "bureau", je souhaite pouvoir voir les détails d'un élément afin de mieux me renseigner sur ceux-ci.
+
+<details>
+<summary>Détails</summary>
+
+Dans l'onglet "Liste des éléments", à coté de chaque éléments (groupé par référence) se trouve un bouton "détails". Lorsque l'on clique sur ce bouton, un formulaire s'affiche par dessus la liste. Ce formulaire contient les champs suivants:
+
+* Matériau
+* Description
+* Dimensions (Avec les sous-champs: Longueur, largeur, hauteur, diamètre, Entre-Axe)
+* Fournisseur (avec les sous-champs suivants: Nom, mail, téléphone, code postal, localité, adresse)
+
+En dessous, se trouve un bouton "Modifier" (Voir US: Modifier détails éléments)
+
+_Critères d'acceptations:_ <br>
+Si un champ ne contient pas de données correspondante en base de données, il sera marqué null<br>
+Un bouton croix est présent pour fermer cette fenêtre.
+
+</details>
+
+***
+
+### _**US15: Nouvelle catégorie**_ <br>
+En tant qu'utilisateur "bureau", je souhaite pouvoir ajouter une catégorie afin d'adapter mes stocks.
 
 <details>
 <summary>Détails</summary>
@@ -329,8 +352,8 @@ Si les données sont valides, au clic sur le bouton "valider", un message s'affi
 
 ***
 
-### _**US14: Nouveau fournisseur**_ <br>
-En tant qu'utilisateur, je souhaite pouvoir ajouter un fournisseur afin d'adapter mes stocks.
+### _**US16: Nouveau fournisseur**_ <br>
+En tant qu'utilisateur "bureau", je souhaite pouvoir ajouter un fournisseur afin d'adapter mes stocks.
 
 <details>
 <summary>Détails</summary>
