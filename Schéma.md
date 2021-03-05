@@ -1,6 +1,6 @@
 # Schéma relationnel
 
-![schema relationnel](https://github.com/MagnesSimon/TFE2021/blob/main/Schema/shema%20relationnel.PNG)
+![schema relationnel](https://github.com/MagnesSimon/TFE2021/blob/main/Schema/schema%20relationnel_V6.PNG)
 
 ## Explication:
 Un élément présent dans le stock est une entité appelée ici accessoire et est défini par:
@@ -53,4 +53,4 @@ Pour les accessoires et ses caractéristiques, il existe également un *historiq
 
 # Schéma base de données
 
-![Schéma base de données](https://github.com/MagnesSimon/TFE2021/blob/main/Schema/shemaBDD_V4.PNG)
+![Schéma base de données](https://github.com/MagnesSimon/TFE2021/blob/main/Schema/schemaBDD_V5.PNG)
