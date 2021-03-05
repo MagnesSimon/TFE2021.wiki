@@ -259,6 +259,17 @@ Lorsque la valeur de la case "Commande en cours" est "Oui", un bouton avec marqu
 
 ***
 
+### _**US12: Fiche de commande**_ <br>
+En tant qu'utilisateur "bureau", je souhaite pouvoir générer une fiche de commande afin de facilité la commande de matériaux.
+
+<details>
+<summary>Détails</summary>
+
+
+</details>
+
+***
+
 ### _**US12: Liste éléments (Atelier)**_ <br>
 En tant qu'utilisateur atelier, je souhaite avoir une liste des matériaux dans le stock afin de manipuler cette liste.
 
