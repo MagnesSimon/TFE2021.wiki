@@ -186,7 +186,17 @@ La données rentrée doit obligatoirement être une donnée valide (nombre entie
 
 ***
 
-### _**US09: Historique**_ <br>
+### _**US09: Image de l'élément**_ <br>
+En tant qu'utilisateur "bureau", je souhaite pouvoir voir la photo des éléments de mon stock afin de mieux les différencier.
+
+<details>
+<summary>Détails</summary>
+Sur chacune des listes du bureau (liste de tout les éléments, historique, matériaux à recommander), lorsque l'on survole avec la souris la case "Nom élément", une photo de l'élément s'affiche par dessus la liste.
+</details>
+
+***
+
+### _**US10: Historique**_ <br>
 En tant qu'utilisateur bureau, je souhaite avoir accès à un historique afin d'être informé de mes mouvements de stock.
 
 <details>
@@ -216,7 +226,7 @@ Lorsque une quantité modifiée (en stock ou minimale) est positive, la case est
 
 ***
 
-### _**US10: Matériaux en pénurie**_ <br>
+### _**US11: Matériaux en pénurie**_ <br>
 En tant qu'utilisateur bureau, je souhaite avoir accès à la liste des matériaux dont la quantité est inférieur au seuil minimal afin de préparer mes commande vers les fournisseur.
 
 <details>
@@ -281,7 +291,7 @@ Dans les champs ouvert suite au clic avec les boutons "enlever plusieurs" et "aj
 
 ***
 
-### _**US12: Barre de recherche (Atelier)**_ <br>
+### _**US13: Barre de recherche (Atelier)**_ <br>
 En tant qu'utilisateur atelier, je souhaite avoir une barre de recherche pour les matériaux afin de gagner du temps.
 
 <details>
@@ -297,7 +307,7 @@ Si il n'y a pas de résultat avec les données encodée dans le champs de recher
 
 ***
 
-### _**US13: Consommer un matériau (Atelier)**_ <br>
+### _**US14: Consommer un matériau (Atelier)**_ <br>
 En tant qu'utilisateur atelier, je souhaite pouvoir encoder le nombre de matériaux que j'ai consommé afin d'adapter le stock.
 
 <details>
@@ -321,7 +331,7 @@ L'utilisateur peut encoder une quantité qui entraine une valeur négative dans 
 
 ***
 
-### _**US14: Détails d'un élément**_ <br>
+### _**US15: Détails d'un élément**_ <br>
 En tant qu'utilisateur "bureau", je souhaite pouvoir voir les détails d'un élément afin de mieux me renseigner sur ceux-ci.
 
 <details>
@@ -346,7 +356,7 @@ Un bouton croix est présent pour fermer cette fenêtre.
 
 ***
 
-### _**US15: Nouvelle catégorie**_ <br>
+### _**US16: Nouvelle catégorie**_ <br>
 En tant qu'utilisateur "bureau", je souhaite pouvoir ajouter une catégorie afin d'adapter mes stocks.
 
 <details>
@@ -370,7 +380,7 @@ Si les données sont valides, au clic sur le bouton "valider", un message s'affi
 
 ***
 
-### _**US16: Nouveau fournisseur**_ <br>
+### _**US17: Nouveau fournisseur**_ <br>
 En tant qu'utilisateur "bureau", je souhaite pouvoir ajouter un fournisseur afin d'adapter mes stocks.
 
 <details>
