@@ -270,7 +270,7 @@ En tant qu'utilisateur "bureau", je souhaite pouvoir générer une fiche de comm
 
 ***
 
-### _**US12: Liste éléments (Atelier)**_ <br>
+### _**US13: Liste éléments (Atelier)**_ <br>
 En tant qu'utilisateur atelier, je souhaite avoir une liste des matériaux dans le stock afin de manipuler cette liste.
 
 <details>
@@ -302,7 +302,7 @@ Dans les champs ouvert suite au clic avec les boutons "enlever plusieurs" et "aj
 
 ***
 
-### _**US13: Barre de recherche (Atelier)**_ <br>
+### _**US14: Barre de recherche (Atelier)**_ <br>
 En tant qu'utilisateur atelier, je souhaite avoir une barre de recherche pour les matériaux afin de gagner du temps.
 
 <details>
@@ -318,7 +318,7 @@ Si il n'y a pas de résultat avec les données encodée dans le champs de recher
 
 ***
 
-### _**US14: Consommer un matériau (Atelier)**_ <br>
+### _**US15: Consommer un matériau (Atelier)**_ <br>
 En tant qu'utilisateur atelier, je souhaite pouvoir encoder le nombre de matériaux que j'ai consommé afin d'adapter le stock.
 
 <details>
@@ -342,7 +342,7 @@ L'utilisateur peut encoder une quantité qui entraine une valeur négative dans 
 
 ***
 
-### _**US15: Détails d'un élément**_ <br>
+### _**US16: Détails d'un élément**_ <br>
 En tant qu'utilisateur "bureau", je souhaite pouvoir voir les détails d'un élément afin de mieux me renseigner sur ceux-ci.
 
 <details>
@@ -367,7 +367,7 @@ Un bouton croix est présent pour fermer cette fenêtre.
 
 ***
 
-### _**US16: Nouvelle catégorie**_ <br>
+### _**US17: Nouvelle catégorie**_ <br>
 En tant qu'utilisateur "bureau", je souhaite pouvoir ajouter une catégorie afin d'adapter mes stocks.
 
 <details>
@@ -391,7 +391,7 @@ Si les données sont valides, au clic sur le bouton "valider", un message s'affi
 
 ***
 
-### _**US17: Nouveau fournisseur**_ <br>
+### _**US18: Nouveau fournisseur**_ <br>
 En tant qu'utilisateur "bureau", je souhaite pouvoir ajouter un fournisseur afin d'adapter mes stocks.
 
 <details>
