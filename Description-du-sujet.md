@@ -54,5 +54,20 @@ Les risques de bris, chutes, ou salissures sont minimes car dans l'atelier, les 
 - 8.2. Je dois pouvoir afficher une liste complète des fournisseurs et de leurs caractéristiques.
 
 ## *Besoin de _l'utilisateur atelier* 
+### *1. Choix Utilisateur*
+- 1.1. Je dois pouvoir choisir le type d'utilisateur auquel je correspond.
+- 1.2. Je dois pouvoir changer de type d'utilisateur.
+### *2. Liste des éléments du stock*
+- 2.1. Je dois pouvoir afficher la liste complète des éléments du stock.
+- 2.2. Je dois pouvoir effectuer une recherche basé sur le nom ou la référence d'un élément.
+- 2.3. Je dois pouvoir afficher une photo d'un élément voulu.
+### *3. Mouvements des stocks*
+- 3.1. Je dois pouvoir encoder un retrait de 1 unité pour un élément du stock voulu.
+- 3.2. je dois pouvoir encoder un retrait de plusieurs unités pour un élément du stock voulu.
+- 3.3. Je dois pouvoir encoder un ajout de plusieurs unités pour un élément du stock voulu.
+
+***
+
+Les différents besoins sont présent de manière plus détaillée et sous forme de users stories [ici](https://github.com/MagnesSimon/TFE2021/wiki/User-Stories)
 
 
