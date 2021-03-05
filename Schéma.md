@@ -32,6 +32,7 @@ Les accessoires sont caractérisés par des *caractéristiques* qui sont défini
 * Le matériau dans lequel est fait l'accessoire _exemple: inox AISI, zarmak_
 * La quantité lors de la commande (1 pièces, 1 paires, lot de 5,...)
 * Le détails (indication supplémentaires variée et optionnelle)
+* Une image de l'accessoire
 
 Lié aux caractéristiques, se trouve également une entité *fournisseur* qui est définie par:
 * Son nom
