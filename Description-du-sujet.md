@@ -69,6 +69,6 @@ Les risques de bris, chutes, ou salissures sont minimes car dans l'atelier, les 
 
 ***
 
-Les différents besoins sont présent de manière plus détaillée et sous forme de users stories [ici](https://github.com/MagnesSimon/TFE2021/wiki/User-Stories)
+Les différents besoins sont présents de manière plus détaillée et sous forme de users stories [ici](https://github.com/MagnesSimon/TFE2021/wiki/User-Stories)
 
 
