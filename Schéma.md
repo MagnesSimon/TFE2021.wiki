@@ -20,7 +20,7 @@ Un accessoire est également décrit par une *finition* qui se définit par:
 * Le nom de la finition _exemple: chromé_
 * L'effet de la finition _exemple: brossé, brillant, ..._
 
-Un accessoire fait parti d'une *catégorie* qui est définie par:
+Un accessoire fait partie d'une *catégorie* qui est définie par:
 * Le nom de la catégorie
 
 Chaque catégorie fait partie d'un *pôle* qui est défini par:
@@ -42,7 +42,7 @@ Lié aux caractéristiques, se trouve également une entité *fournisseur* qui e
 
 Chaque fournisseur se situe dans une *localité* définie par:
 * Son code postal
-* le nom de la localité
+* Le nom de la localité
 
 Pour les accessoires et ses caractéristiques, il existe également un *historique* qui permet d'avoir une traçabilité des mouvements des stocks et est défini par:
 * La date et l'heure de la modification
